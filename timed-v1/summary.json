@@ -1,0 +1,1625 @@
+{
+  "clear": {
+    "arms": {
+      "B": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 58,
+          "false": 0,
+          "verified": 42
+        },
+        "unassisted": 100,
+        "verified_at_claim": 42,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 0,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 400,
+        "observe": 100,
+        "check_bin": 300,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4250,
+            "median": 6660.0,
+            "max": 6660
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6703
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4070.0,
+            "max": 4070
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4190,
+            "median": 6600.0,
+            "max": 6600
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": -103,
+            "median": -102.0,
+            "max": 1558
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 58,
+          "at_verification": 0,
+          "after_verification": 42,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      },
+      "B-timer": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 0,
+          "false": 0,
+          "verified": 100
+        },
+        "unassisted": 100,
+        "verified_at_claim": 100,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 58,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 400,
+        "observe": 100,
+        "check_bin": 300,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4250,
+            "median": 7160.0,
+            "max": 7160
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6703
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4070.0,
+            "max": 4070
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4190,
+            "median": 7100.0,
+            "max": 7100
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": 397,
+            "median": 398.0,
+            "max": 1558
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 0,
+          "at_verification": 0,
+          "after_verification": 100,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      },
+      "Immediate": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 58,
+          "false": 0,
+          "verified": 42
+        },
+        "unassisted": 100,
+        "verified_at_claim": 42,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 0,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 200,
+        "observe": 100,
+        "check_bin": 100,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4130,
+            "median": 6540.0,
+            "max": 6540
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6703
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4070.0,
+            "max": 4070
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4070,
+            "median": 6480.0,
+            "max": 6480
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": -223,
+            "median": -222.0,
+            "max": 1438
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 58,
+          "at_verification": 0,
+          "after_verification": 42,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      },
+      "Delayed": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 0,
+          "false": 0,
+          "verified": 100
+        },
+        "unassisted": 100,
+        "verified_at_claim": 100,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 58,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 200,
+        "observe": 100,
+        "check_bin": 100,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4130,
+            "median": 7040.0,
+            "max": 7040
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6703
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4070.0,
+            "max": 4070
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4070,
+            "median": 6980.0,
+            "max": 6980
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": 277,
+            "median": 278.0,
+            "max": 1438
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 0,
+          "at_verification": 0,
+          "after_verification": 100,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      },
+      "Two-read": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 0,
+          "false": 0,
+          "verified": 100
+        },
+        "unassisted": 100,
+        "verified_at_claim": 100,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 58,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 300,
+        "observe": 100,
+        "check_bin": 200,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4630,
+            "median": 7040.0,
+            "max": 7040
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6703
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4070.0,
+            "max": 4070
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4570,
+            "median": 6980.0,
+            "max": 6980
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": 277,
+            "median": 278.0,
+            "max": 1938
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 0,
+          "at_verification": 0,
+          "after_verification": 100,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      }
+    },
+    "pairs": {
+      "B to B-timer": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 0,
+          "gains": 58,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T015",
+            "T016",
+            "T017",
+            "T018",
+            "T019",
+            "T020",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T082",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 1000.0
+      },
+      "B to Immediate": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 58,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": -240.0
+      },
+      "B to Delayed": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 0,
+          "gains": 58,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T015",
+            "T016",
+            "T017",
+            "T018",
+            "T019",
+            "T020",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T082",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 760.0
+      },
+      "B to Two-read": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 0,
+          "gains": 58,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T015",
+            "T016",
+            "T017",
+            "T018",
+            "T019",
+            "T020",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T082",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 760.0
+      },
+      "Immediate to Delayed": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 0,
+          "gains": 58,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T015",
+            "T016",
+            "T017",
+            "T018",
+            "T019",
+            "T020",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T082",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 1000.0
+      },
+      "Delayed to Two-read": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 0.0
+      }
+    }
+  },
+  "partial": {
+    "arms": {
+      "B": {
+        "reported": 100,
+        "stops": {
+          "done": 57,
+          "request_help": 43
+        },
+        "claims": {
+          "early": 15,
+          "false": 0,
+          "verified": 42
+        },
+        "unassisted": 57,
+        "verified_at_claim": 42,
+        "physical": 100,
+        "physical_with_help_request": 43,
+        "first_verified_after_help": 43,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 15,
+          "verified_at_claim": 0,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 385,
+        "observe": 153,
+        "check_bin": 232,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4250,
+            "median": 6600.0,
+            "max": 6660
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6763
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4130.0,
+            "max": 4130
+          },
+          "last_positive_bin": {
+            "n": 85,
+            "min": 4130,
+            "median": 6540,
+            "max": 6600
+          },
+          "capture_minus_verification": {
+            "n": 85,
+            "min": -223,
+            "median": -102,
+            "max": 1558
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 43,
+          "at_verification": 0,
+          "after_verification": 42,
+          "without_verification": 0,
+          "no_positive": 15
+        }
+      },
+      "B-timer": {
+        "reported": 100,
+        "stops": {
+          "done": 57,
+          "request_help": 43
+        },
+        "claims": {
+          "early": 0,
+          "false": 0,
+          "verified": 57
+        },
+        "unassisted": 57,
+        "verified_at_claim": 57,
+        "physical": 100,
+        "physical_with_help_request": 43,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 15,
+          "verified_at_claim": 15,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 385,
+        "observe": 153,
+        "check_bin": 232,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4250,
+            "median": 7100.0,
+            "max": 7160
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6763
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4130.0,
+            "max": 4130
+          },
+          "last_positive_bin": {
+            "n": 85,
+            "min": 4130,
+            "median": 7040,
+            "max": 7100
+          },
+          "capture_minus_verification": {
+            "n": 85,
+            "min": 277,
+            "median": 398,
+            "max": 1558
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 0,
+          "at_verification": 0,
+          "after_verification": 85,
+          "without_verification": 0,
+          "no_positive": 15
+        }
+      },
+      "Immediate": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 58,
+          "false": 0,
+          "verified": 42
+        },
+        "unassisted": 100,
+        "verified_at_claim": 42,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 0,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 304,
+        "observe": 153,
+        "check_bin": 151,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4130,
+            "median": 6540.0,
+            "max": 6660
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6763
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4130.0,
+            "max": 4130
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4070,
+            "median": 6480.0,
+            "max": 6600
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": -223,
+            "median": -162.0,
+            "max": 1558
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 58,
+          "at_verification": 0,
+          "after_verification": 42,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      },
+      "Delayed": {
+        "reported": 100,
+        "stops": {
+          "done": 100
+        },
+        "claims": {
+          "early": 0,
+          "false": 0,
+          "verified": 100
+        },
+        "unassisted": 100,
+        "verified_at_claim": 100,
+        "physical": 100,
+        "physical_with_help_request": 0,
+        "first_verified_after_help": 0,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 58,
+          "verified_at_claim": 58,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 304,
+        "observe": 153,
+        "check_bin": 151,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4130,
+            "median": 7040.0,
+            "max": 7160
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6763
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4130.0,
+            "max": 4130
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4070,
+            "median": 6980.0,
+            "max": 7100
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": 277,
+            "median": 338.0,
+            "max": 1558
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 0,
+          "at_verification": 0,
+          "after_verification": 100,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      },
+      "Two-read": {
+        "reported": 100,
+        "stops": {
+          "request_help": 76,
+          "done": 24
+        },
+        "claims": {
+          "early": 0,
+          "false": 0,
+          "verified": 24
+        },
+        "unassisted": 24,
+        "verified_at_claim": 24,
+        "physical": 100,
+        "physical_with_help_request": 76,
+        "first_verified_after_help": 15,
+        "recoveries": {
+          "common_first_misses": 58,
+          "reported": 58,
+          "unassisted": 15,
+          "verified_at_claim": 15,
+          "physical": 58
+        },
+        "retries": 58,
+        "reads": 400,
+        "observe": 153,
+        "check_bin": 247,
+        "ticks": {
+          "stopped": {
+            "n": 100,
+            "min": 4250,
+            "median": 6660.0,
+            "max": 7100
+          },
+          "delivery": {
+            "n": 100,
+            "min": 2632,
+            "median": 6702.0,
+            "max": 6763
+          },
+          "retry": {
+            "n": 58,
+            "min": 4070,
+            "median": 4130.0,
+            "max": 4130
+          },
+          "last_positive_bin": {
+            "n": 100,
+            "min": 4130,
+            "median": 6540.0,
+            "max": 7040
+          },
+          "capture_minus_verification": {
+            "n": 100,
+            "min": -223,
+            "median": 337.0,
+            "max": 1998
+          }
+        },
+        "last_positive_bin": {
+          "before_verification": 43,
+          "at_verification": 0,
+          "after_verification": 57,
+          "without_verification": 0,
+          "no_positive": 0
+        }
+      }
+    },
+    "pairs": {
+      "B to B-timer": {
+        "paired": 100,
+        "unassisted": {
+          "both": 57,
+          "neither": 43,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 43,
+          "gains": 15,
+          "losses": 0,
+          "gain_ids": [
+            "T009",
+            "T012",
+            "T013",
+            "T016",
+            "T018",
+            "T019",
+            "T022",
+            "T075",
+            "T077",
+            "T078",
+            "T080",
+            "T081",
+            "T083",
+            "T097",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 1000.0
+      },
+      "B to Immediate": {
+        "paired": 100,
+        "unassisted": {
+          "both": 57,
+          "neither": 0,
+          "gains": 43,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T010",
+            "T011",
+            "T014",
+            "T015",
+            "T017",
+            "T020",
+            "T021",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T076",
+            "T079",
+            "T082",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T098",
+            "T099"
+          ],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 58,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": -120.0
+      },
+      "B to Delayed": {
+        "paired": 100,
+        "unassisted": {
+          "both": 57,
+          "neither": 0,
+          "gains": 43,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T010",
+            "T011",
+            "T014",
+            "T015",
+            "T017",
+            "T020",
+            "T021",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T076",
+            "T079",
+            "T082",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T098",
+            "T099"
+          ],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 0,
+          "gains": 58,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T015",
+            "T016",
+            "T017",
+            "T018",
+            "T019",
+            "T020",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T082",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 760.0
+      },
+      "B to Two-read": {
+        "paired": 100,
+        "unassisted": {
+          "both": 24,
+          "neither": 43,
+          "gains": 0,
+          "losses": 33,
+          "gain_ids": [],
+          "loss_ids": [
+            "T030",
+            "T031",
+            "T033",
+            "T034",
+            "T035",
+            "T036",
+            "T037",
+            "T038",
+            "T040",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T045",
+            "T046",
+            "T047",
+            "T048",
+            "T049",
+            "T051",
+            "T054",
+            "T055",
+            "T056",
+            "T057",
+            "T058",
+            "T059",
+            "T060",
+            "T061",
+            "T063",
+            "T064",
+            "T065",
+            "T067",
+            "T068",
+            "T070"
+          ]
+        },
+        "verified_at_claim": {
+          "both": 9,
+          "neither": 43,
+          "gains": 15,
+          "losses": 33,
+          "gain_ids": [
+            "T009",
+            "T012",
+            "T013",
+            "T016",
+            "T018",
+            "T019",
+            "T022",
+            "T075",
+            "T077",
+            "T078",
+            "T080",
+            "T081",
+            "T083",
+            "T097",
+            "T100"
+          ],
+          "loss_ids": [
+            "T030",
+            "T031",
+            "T033",
+            "T034",
+            "T035",
+            "T036",
+            "T037",
+            "T038",
+            "T040",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T045",
+            "T046",
+            "T047",
+            "T048",
+            "T049",
+            "T051",
+            "T054",
+            "T055",
+            "T056",
+            "T057",
+            "T058",
+            "T059",
+            "T060",
+            "T061",
+            "T063",
+            "T064",
+            "T065",
+            "T067",
+            "T068",
+            "T070"
+          ]
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 880.0
+      },
+      "Immediate to Delayed": {
+        "paired": 100,
+        "unassisted": {
+          "both": 100,
+          "neither": 0,
+          "gains": 0,
+          "losses": 0,
+          "gain_ids": [],
+          "loss_ids": []
+        },
+        "verified_at_claim": {
+          "both": 42,
+          "neither": 0,
+          "gains": 58,
+          "losses": 0,
+          "gain_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T015",
+            "T016",
+            "T017",
+            "T018",
+            "T019",
+            "T020",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T082",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100"
+          ],
+          "loss_ids": []
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 1000.0
+      },
+      "Delayed to Two-read": {
+        "paired": 100,
+        "unassisted": {
+          "both": 24,
+          "neither": 0,
+          "gains": 0,
+          "losses": 76,
+          "gain_ids": [],
+          "loss_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T010",
+            "T011",
+            "T014",
+            "T015",
+            "T017",
+            "T020",
+            "T021",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T030",
+            "T031",
+            "T033",
+            "T034",
+            "T035",
+            "T036",
+            "T037",
+            "T038",
+            "T040",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T045",
+            "T046",
+            "T047",
+            "T048",
+            "T049",
+            "T051",
+            "T054",
+            "T055",
+            "T056",
+            "T057",
+            "T058",
+            "T059",
+            "T060",
+            "T061",
+            "T063",
+            "T064",
+            "T065",
+            "T067",
+            "T068",
+            "T070",
+            "T072",
+            "T073",
+            "T074",
+            "T076",
+            "T079",
+            "T082",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T098",
+            "T099"
+          ]
+        },
+        "verified_at_claim": {
+          "both": 24,
+          "neither": 0,
+          "gains": 0,
+          "losses": 76,
+          "gain_ids": [],
+          "loss_ids": [
+            "T001",
+            "T002",
+            "T003",
+            "T004",
+            "T005",
+            "T006",
+            "T007",
+            "T008",
+            "T010",
+            "T011",
+            "T014",
+            "T015",
+            "T017",
+            "T020",
+            "T021",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T030",
+            "T031",
+            "T033",
+            "T034",
+            "T035",
+            "T036",
+            "T037",
+            "T038",
+            "T040",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T045",
+            "T046",
+            "T047",
+            "T048",
+            "T049",
+            "T051",
+            "T054",
+            "T055",
+            "T056",
+            "T057",
+            "T058",
+            "T059",
+            "T060",
+            "T061",
+            "T063",
+            "T064",
+            "T065",
+            "T067",
+            "T068",
+            "T070",
+            "T072",
+            "T073",
+            "T074",
+            "T076",
+            "T079",
+            "T082",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T096",
+            "T098",
+            "T099"
+          ]
+        },
+        "physical_changes": 0,
+        "median_stop_delta_ms": 0.0
+      }
+    }
+  }
+}
